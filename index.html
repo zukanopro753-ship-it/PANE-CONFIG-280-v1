@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TEAM Menu — Free Fire</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+
+    <header class="header">
+      <div class="avatar-wrap">
+        <img id="avatar" src="https://i.imgur.com/C09Drub.jpeg" alt="Avatar admin" />
+      </div>
+      <div class="title-block">
+        <h1 class="title blink-rainbow">TEAM MENU</h1>
+        <div class="device-info" id="device-info">
+          <!-- JS sẽ điền thông tin thiết bị (Pin, UA...) -->
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <section id="login-area" class="card">
+        <h2>Nhập key</h2>
+        <div class="log-small" id="log">Log: sẵn sàng...</div>
+
+        <div class="input-row">
+          <input id="key-input" placeholder="Nhập key — bắt đầu TEAM- (ví dụ TEAM-30, TEAM-1d, TEAM-1tháng)"
+                 autocomplete="off" />
+          <button id="btn-validate" class="btn blink-button">Xác nhận key 🔥</button>
+        </div>
+
+        <p class="hint">Key bắt đầu <strong>TEAM-</strong> — tự kiếm nhé</p>
+
+        <div class="status-row">
+          <div>Trạng thái key: <span id="key-status" class="status-off">OFFLINE</span></div>
+          <div>Thời gian còn lại: <span id="countdown">00:00:00</span></div>
+        </div>
+
+        <div class="active-keys">
+          <h3>Key đã hoạt động</h3>
+          <ul id="active-keys-list"></ul>
+        </div>
+      </section>
+
+      <section id="menu-area" class="card hidden">
+        <h2 class="menu-title">MENU CHỨC NĂNG</h2>
+
+        <div class="func-grid" id="functions">
+          <!-- Mỗi chức năng gồm icon + label + checkbox -->
+          <label class="func-card"><span class="icon">🎯</span><span>AIMLOCK</span>
+            <input type="checkbox" data-func="aimlock" />
+          </label>
+
+          <label class="func-card"><span class="icon">🎯</span><span>AIMBOT</span>
+            <input type="checkbox" data-func="aimbot" />
+          </label>
+
+          <label class="func-card"><span class="icon">⚡</span><span>NHẠY X10</span>
+            <input type="checkbox" data-func="nhayx10" />
+          </label>
+
+          <label class="func-card"><span class="icon">🎚️</span><span>SENSITIVITY MAX</span>
+            <input type="checkbox" data-func="sensitivity" />
+          </label>
+
+          <label class="func-card"><span class="icon">🛡️</span><span>NORECOIL</span>
+            <input type="checkbox" data-func="norecoil" />
+          </label>
+
+          <label class="func-card"><span class="icon">📸</span><span>PIX LỐ ĐẦU</span>
+            <input type="checkbox" data-func="pixlo" />
+          </label>
+
+          <label class="func-card"><span class="icon">🎯</span><span>HEADTRICK</span>
+            <input type="checkbox" data-func="headtrick" />
+          </label>
+
+          <label class="func-card"><span class="icon">🔫</span><span>AIM M1887</span>
+            <input type="checkbox" data-func="aim_m1887" />
+          </label>
+
+          <label class="func-card"><span class="icon">🔫</span><span>AIM MP40</span>
+            <input type="checkbox" data-func="aim_mp40" />
+          </label>
+
+          <label class="func-card"><span class="icon">🔫</span><span>AIM UMP</span>
+            <input type="checkbox" data-func="aim_ump" />
+          </label>
+
+        </div>
+
+        <div class="controls">
+          <input id="file-input" type="file" multiple />
+          <button id="btn-open-ff" class="btn green">Mở Free Fire</button>
+          <button id="btn-logout" class="btn red">Đăng xuất & Khóa key</button>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <a id="zalo-link" class="contact" href="https://zalo.me/0123456789" target="_blank" rel="noopener noreferrer">💬 Liên hệ admin (Zalo)</a>
+      <div class="credits">© TEAM • Liên hệ admin để mua key</div>
+    </footer>
+
+    <div id="toast" class="toast"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
